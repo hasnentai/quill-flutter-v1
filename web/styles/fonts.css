@@ -1,0 +1,27 @@
+/**
+ * Font Family Classes
+ * ===================
+ * Package default font definitions for Quill editor.
+ * Custom fonts can be added via FontRegistry in Flutter or by
+ * extending this CSS in your app's custom stylesheet.
+ */
+
+/* Font family support - Global */
+.ql-font-roboto { font-family: 'Roboto', sans-serif; }
+
+/* Font family support - Editor content */
+.ql-editor .ql-font-roboto { font-family: 'Roboto', sans-serif; }
+
+/* Font picker dropdown labels - Default (fallback for empty value) */
+.ql-snow .ql-picker.ql-font .ql-picker-label::before,
+.ql-snow .ql-picker.ql-font .ql-picker-item::before {
+  content: 'Roboto';
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Font picker - Roboto */
+.ql-snow .ql-picker.ql-font .ql-picker-label[data-value="roboto"]::before,
+.ql-snow .ql-picker.ql-font .ql-picker-item[data-value="roboto"]::before {
+  content: 'Roboto';
+  font-family: 'Roboto', sans-serif;
+}

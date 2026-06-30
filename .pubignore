@@ -1,0 +1,35 @@
+doc/
+test/
+example/
+*.iml
+*.packages
+*.lock
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+example/.pub-cache/
+example/build/
+example/ios/
+example/android/
+COMPARISON_WITH_FLUTTER_QUILL.md
+DEVELOPER_GUIDE.md
+GEMINI.md
+package_deployment.sh
+package_deployment_README.md
+
+# Exclude .dart_tool directories (build artifacts)
+.dart_tool/
+**/.dart_tool/
+**/chrome-device/
+
+# Exclude publish script
+publish.sh
+
+# Exclude deployment artifacts
+quill-editor-deployment_*.zip
+*.zip
+
+# Exclude credential files
+credentials.json
+**/credentials.json
